@@ -31,8 +31,8 @@ plt.show()
 duration = int(movies_1990s["duration_min"].mode()[0])
 print("Most frequent movie duration (1990s):", duration)
 
-# Step 5: Filter for Action movies
 action_movies_1990s = movies_1990s[movies_1990s["genre"].str.contains("Action", na=False)]
 
 short_movie_count = (action_movies_1990s["duration_min"] < 90).sum()
 print("Number of short action movies (1990s):", short_movie_count)
+
