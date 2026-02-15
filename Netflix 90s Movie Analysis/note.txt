@@ -1,0 +1,69 @@
+Netflix 1990s Movies Analysis – Project Notes
+
+Project Objective:
+
+Explore Netflix movies released in the 1990s using exploratory data analysis (EDA).
+
+Understand trends in movie durations and identify short action movies.
+
+Dataset:
+
+File: netflix_data.csv
+
+Key columns used:
+
+type → Movie or TV Show
+
+release_year → Year of release
+
+duration → Duration of the movie in minutes
+
+genre → Movie genres
+
+Steps Taken:
+
+Filter Movies from the 1990s:
+
+Kept rows where type == 'Movie' and release_year between 1990–1999.
+
+Clean Duration Column:
+
+Converted durations to integers (removed ' min' if present).
+
+Dropped movies with missing duration.
+
+Visualize Movie Durations:
+
+Plotted a histogram of movie durations.
+
+Observed that most movies were around 90–100 minutes.
+
+Find Most Frequent Movie Duration:
+
+Calculated mode of duration_min.
+
+Result: 94 minutes
+
+Identify Short Action Movies (<90 min):
+
+Filtered movies containing "Action" in genre.
+
+Counted movies with duration < 90 minutes.
+
+Result: 7 movies
+
+Insights:
+
+Most 1990s Netflix movies were ~1.5 hours long.
+
+Short action movies were rare.
+
+A few long movies (>150 min) indicate epic-length or special features.
+
+Optional Next Steps / Experiments:
+
+Compare durations across genres (Comedy vs Action vs Drama).
+
+Analyze directors or countries that produced most 1990s movies.
+
+Explore trends over the decade (early 90s vs late 90s).
